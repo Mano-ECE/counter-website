@@ -1,0 +1,48 @@
+
+body {
+    background-color: #666565;
+}
+
+h1{
+    font-family: monospace;
+    font-size:40px;
+}
+
+h2{
+     font-family: monospace;
+     color:antiquewhite;
+}
+
+
+body{
+    justify-content:center;
+    height:100vh;
+    align-items:center;
+    display:flex;
+    margin:0px;
+}
+
+p{
+    font-size: 30px;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+.counter_container{
+    background-color:#69f5f5;
+    text-align: center;
+    padding:20px;
+    border-radius:20px;
+    margin:50px;
+    width:350px;
+}
+
+button{
+    background-color: #3df5d0;
+    padding:12px;
+    margin:5px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+}
