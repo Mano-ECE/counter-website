@@ -1,7 +1,7 @@
 Deployment Details:
 - Hosting Platform: GitHub Pages
 - Repository: counter-website
-- Live Website: [Paste your deployed website URL]
+- Live Website: https://mano-ece.github.io/counter-website/
 - Deployment Type: Static Website
 - Deployment Date: 23 December 2026
 
